@@ -12,16 +12,10 @@ cd ~/.dotfiles
 
 ## Setup commit signing
 
-Add the path to the signing key to `~/.gitconfig`: (it will automatically be used
+Add the path to the signing key to `~/.config/jj/config.toml`: (it will automatically be used
 for projects in `~/dev/`)
 
-```gitconfig
-[user]
-        signingkey = ~/.ssh/key.pub
-```
-
-Add the path to the signing key to `~/.config/jj/config.toml`:
-
 ```toml
+[signing]
 key = "~/.ssh/key.pub"
 ```

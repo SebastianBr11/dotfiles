@@ -3,6 +3,9 @@
 	email =  41546861+SebastianBr11@users.noreply.github.com
 [gpg]
         format = ssh
+[gpg.ssh]
+    allowedSignersFile = ~/.config/git/allowed_signers
+    defaultKeyCommand = ssh-add -L
 [rerere]
 	enabled = true
 [init]
