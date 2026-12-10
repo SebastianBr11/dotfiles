@@ -52,6 +52,7 @@ require("conform").setup({
     -- Other
     json = webdev_formatters,
     jsonc = webdev_formatters,
+    markdown = { "rumdl" },
     sh = { "shfmt" },
   },
 })
