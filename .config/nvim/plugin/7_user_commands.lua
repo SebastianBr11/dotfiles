@@ -10,6 +10,12 @@ vim.api.nvim_create_user_command("PackStatus", function()
   vim.pack.update(nil, { offline = true })
 end, {})
 
+vim.api.nvim_create_user_command("LspLog", function()
+  vim.cmd.vsplit(vim.lsp.log.get_filename())
+end, {
+  desc = "Get all the lsp logs",
+})
+
 vim.api.nvim_create_user_command("LtexLanguage", function(opts)
   -- Set the LTEX language by inserting or updating its comment at the top of the buffer.
   local languages = { de = "de-DE", en = "en-US", es = "es-ES" }
